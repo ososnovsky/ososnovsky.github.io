@@ -4,9 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Intake: Czech D&amp;O risk records for underwriters</title>
-  <meta name="description"
-    content="Intake turns a Czech company ID or a broker's submission pack into a cited, English risk record for D&amp;O underwriters. In development.">
+  <title>Intake: Czech data records from public register</title>
+  <meta name="description" content="Intake turns a Czech company ID into a cited document. In development.">
   <style>
     :root {
       --ink: #1c2430;
@@ -128,24 +127,11 @@
   <main>
     <header>
       <p class="name">Intake</p>
-      <h1>Cited, English risk records for Czech D&amp;O underwriting</h1>
-      <p class="lead">Intake turns a Czech company ID (IČO) or a broker's submission pack into a pre-worked risk record,
-        so underwriters can write Czech directors' and officers' liability risks without a Czech-speaking team.</p>
+      <h1>Cited, English records from public register</h1>
+      <p class="lead">Intake turns a Czech company ID (IČO) into a pre-worked data record without a Czech-speaking team.
+      </p>
       <span class="status">In development</span>
     </header>
-
-    <h2>What it does</h2>
-    <ul>
-      <li>Reads the public Czech registers: the business register, the Collection of Deeds and the insolvency register.
-      </li>
-      <li>Reads filed financial statements, including image-only scans, and checks each figure against the statement's
-        own totals.</li>
-      <li>Reads broker submissions (emails, Word and Excel questionnaires, scanned proposal forms) into a fixed set of
-        fields.</li>
-      <li>Flags missing information and contradictions between the submission and the public record, and drafts the
-        request for missing items in Czech and English.</li>
-      <li>Works out key ratios and red flags, and exports a file note.</li>
-    </ul>
 
     <h2>Principles</h2>
     <div class="grid">
@@ -153,28 +139,21 @@
         <h3>Every value cited</h3>
         <p>Each figure and answer links to the page of the document or register entry it came from.</p>
       </div>
+
       <div class="card">
-        <h3>Advisory only</h3>
-        <p>The underwriter reviews, corrects and decides. Intake never makes underwriting decisions and never sends
-          messages.</p>
-      </div>
-      <div class="card">
-        <h3>EU data residency</h3>
-        <p>Hosting and AI processing stay in the European Union. Customer data is not used to train models.</p>
+        <h3>Data</h3>
+        <p>Data is not used to train models.</p>
       </div>
       <div class="card">
         <h3>Measured accuracy</h3>
-        <p>Statement reading is tested against a hand-checked reference set, with a 95% exact-match threshold.</p>
+        <p>Reading is tested against a hand-checked referece set, with a 95% exact-match threshold.</p>
       </div>
     </div>
 
-    <h2>Who it is for</h2>
-    <p>Underwriters at managing general agents, regional desks and insurers' hubs that write Czech D&amp;O business.</p>
-
     <h2>Contact</h2>
-    <p>Oleg Sosnovskyi · <a href="mailto:ososnovsky@outlook.com">ososnovsky@outlook.com</a></p>
+    <p>Oleg Sosnovsky · <a href="mailto:ostudio.ai@gmail.com.com">ostudio.ai@gmail.com</a></p>
 
-    <footer>Intake is in development and not yet commercially available. © 2026 Oleg Sosnovskyi</footer>
+    <footer>Intake is in development © 2026 Oleg Sosnovsky</footer>
   </main>
 </body>
 
